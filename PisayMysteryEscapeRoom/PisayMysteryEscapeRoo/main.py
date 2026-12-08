@@ -1,4 +1,4 @@
-import game_system
+import gvbhuygbjihbj.PisayMysteryEscapeRoo.game_system as game_system
 
 def main():
 
